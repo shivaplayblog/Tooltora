@@ -1,1 +1,133 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free online tools for images, text, QR codes, calculators, developers and everyday tasks. Fast, simple and private.">
+<meta name="theme-color" content="#101827">
+<title>All-in-One Tools Hub — Free Online Tools</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#172033;--muted:#667085;--line:#e6eaf0;--brand:#5b6cff;--brand2:#8290ff;--dark:#101827;--shadow:0 12px 35px rgba(22,34,65,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.top{background:linear-gradient(120deg,#101827,#1e2c50);color:white;padding:24px max(20px,calc((100% - 1180px)/2)) 54px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:15px}.logo{font-size:19px;font-weight:850;letter-spacing:-.5px}.logo span{color:#98a4ff}.nav a{color:#dce2ff;text-decoration:none;font-size:13px}
+.hero{max-width:1180px;margin:52px auto 0;text-align:center}.eyebrow{color:#aeb8ff;font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;letter-spacing:-2px;margin:12px 0}.hero p{color:#c4cbe0;max-width:650px;margin:0 auto 24px}.search{max-width:600px;margin:auto;display:flex;background:#fff;border-radius:13px;padding:6px;box-shadow:0 12px 35px #080e1e66}.search input{flex:1;min-width:0;border:0;outline:0;padding:12px 14px;color:#182033}.search button,.primary{border:0;background:var(--brand);color:#fff;border-radius:9px;padding:11px 18px;font-weight:750}
+.wrap{max-width:1180px;margin:-22px auto 0;padding:0 20px 60px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}.stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px;text-align:center;box-shadow:var(--shadow)}.stat b{font-size:20px;display:block}.stat span{font-size:12px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:220px 1fr;gap:22px}.side,.panel,.tool-card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.side{padding:16px;height:max-content;position:sticky;top:16px}.side h3{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:5px 9px 10px}.cat{display:flex;width:100%;border:0;background:transparent;text-align:left;padding:10px;border-radius:9px;color:#465064;margin:2px 0}.cat.active,.cat:hover{background:#eef0ff;color:#3948d8;font-weight:750}.content-head{display:flex;justify-content:space-between;align-items:end;margin:3px 0 15px;gap:10px}.content-head h2{margin:0;font-size:23px;letter-spacing:-.6px}.content-head p{margin:3px 0 0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.tool-card{padding:17px;cursor:pointer;transition:.18s;min-height:135px}.tool-card:hover{transform:translateY(-3px);border-color:#c7ccff;box-shadow:0 15px 35px #2635a018}.ico{width:38px;height:38px;border-radius:11px;background:#eef0ff;color:#4d5cff;display:grid;place-items:center;font-size:19px;margin-bottom:12px}.tool-card h3{font-size:15px;margin:0 0 4px}.tool-card p{font-size:12px;color:var(--muted);margin:0}
+.panel{padding:22px;min-height:350px}.panel-top{display:flex;align-items:center;gap:12px;margin-bottom:18px}.back{border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 11px}.panel h2{margin:0;font-size:22px}.panel .desc{color:var(--muted);font-size:13px;margin:2px 0 0}.field{margin:15px 0}.field label{display:block;font-weight:700;font-size:13px;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid #dce1ea;border-radius:9px;padding:11px 12px;outline:none;background:#fff;color:var(--ink)}.field textarea{min-height:125px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:#7b87ff;box-shadow:0 0 0 3px #6574ff18}.actions{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}.secondary{border:1px solid #dce1ea;background:#fff;color:#344054;border-radius:9px;padding:10px 14px;font-weight:700}.output{background:#f7f8fc;border:1px solid var(--line);border-radius:10px;padding:13px;min-height:48px;white-space:pre-wrap;overflow-wrap:anywhere}.hint{font-size:12px;color:var(--muted)}.hidden{display:none!important}.result{font-size:25px;font-weight:800;color:#4655e8}.drop{border:2px dashed #cbd1df;border-radius:12px;padding:24px;text-align:center;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:12px;padding:25px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:5px;padding:9px}.side h3{display:none}.cat{white-space:nowrap;width:auto}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.top{padding-bottom:42px}.hero{margin-top:35px}.stats{gap:7px}.stat{padding:10px 5px}.stat b{font-size:17px}.grid{grid-template-columns:1fr 1fr;gap:9px}.tool-card{padding:13px;min-height:128px}.tool-card h3{font-size:13px}.tool-card p{font-size:11px}.panel{padding:15px}.content-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="nav"><div class="logo">⚡ All-in-One <span>Tools Hub</span></div><a href="#tools">Explore tools ↓</a></div>
+ <section class="hero"><div class="eyebrow">Simple · Free · Useful</div><h1>Everyday tools.<br><span style="color:#9da8ff">All in one place.</span></h1><p>Fast, easy-to-use online tools for images, text, calculations, QR codes and developers. No sign-up required.</p>
+ <div class="search"><input id="search" placeholder="Search a tool… e.g. image compressor"><button onclick="searchTools()">Search</button></div></section>
+</header>
+<main class="wrap" id="tools">
+ <div class="stats"><div class="stat"><b id="toolCount">25+</b><span>Useful tools</span></div><div class="stat"><b>Free</b><span>No subscription</span></div><div class="stat"><b>Private</b><span>Browser-based tools</span></div></div>
+ <div class="layout">
+  <aside class="side"><h3>Categories</h3><div id="cats"></div></aside>
+  <section><div id="listing"><div class="content-head"><div><h2 id="listTitle">Popular tools</h2><p>Choose a tool to get started.</p></div></div><div class="grid" id="grid"></div></div>
+  <div id="workspace" class="panel hidden"></div></section>
+ </div>
+</main>
+<footer>© <span id="year"></span> All-in-One Tools Hub · Built for everyday productivity.<br>Files are processed in your browser where supported. Avoid uploading sensitive information to third-party services.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const tools=[
+['Word Counter','Text','📝','Count words, characters, sentences and paragraphs.','word'],
+['Case Converter','Text','🔠','Convert text to uppercase, lowercase or title case.','case'],
+['Remove Extra Spaces','Text','🧹','Clean repeated spaces and blank lines.','spaces'],
+['Text Reverser','Text','↔️','Reverse text or reverse each word.','reverse'],
+['URL Encoder / Decoder','Text','🔗','Encode or decode text for URLs.','url'],
+['Base64 Encoder / Decoder','Developer','🔐','Encode and decode Base64 text.','base64'],
+['JSON Formatter','Developer','{ }','Format, validate and minify JSON.','json'],
+['HTML Entity Encoder','Developer','</>','Escape or unescape HTML special characters.','html'],
+['Password Generator','Security','🔑','Generate a strong random password.','password'],
+['UUID Generator','Developer','🆔','Create a random UUID v4.','uuid'],
+['QR Code Generator','QR & Barcode','▦','Create a QR code from text or a URL.','qr'],
+['Image Compressor','Image','🖼️','Reduce image file size in your browser.','compress'],
+['Image Resizer','Image','📐','Resize an image by width and height.','resize'],
+['Image Format Converter','Image','🎨','Convert images to PNG, JPEG or WebP.','convert'],
+['Percentage Calculator','Calculator','％','Calculate percentages quickly.','percent'],
+['GST Calculator','Calculator','₹','Calculate GST amount and total price.','gst'],
+['Age Calculator','Calculator','🎂','Calculate age from date of birth.','age'],
+['BMI Calculator','Calculator','⚖️','Estimate body mass index.','bmi'],
+['EMI Calculator','Calculator','🏦','Estimate monthly loan payments.','emi'],
+['Unit Converter','Calculator','📏','Convert common length, weight and temperature units.','units'],
+['Color Converter','Developer','🌈','Convert HEX color to RGB and preview it.','color'],
+['Slug Generator','Text','✍️','Create a URL-friendly slug from a title.','slug'],
+['Character Frequency','Text','📊','Count how often each character appears.','frequency'],
+['Unix Timestamp Converter','Developer','⏱️','Convert Unix timestamp to readable date.','timestamp'],
+['Print / Save as PDF','Document','📄','Use your browser print dialog to save a page as PDF.','print']
+];
+const cats=['All tools','Text','Image','QR & Barcode','Calculator','Developer','Security','Document'];
+let active='All tools';
+const $=id=>document.getElementById(id);
+$('year').textContent=new Date().getFullYear();$('toolCount').textContent=tools.length+'+';
+function renderCats(){ $('cats').innerHTML=cats.map(c=>`<button class="cat ${active===c?'active':''}" onclick="setCat('${c}')">${c==='All tools'?'✦':({'Text':'Tt','Image':'▧','QR & Barcode':'▦','Calculator':'＋','Developer':'⌘','Security':'♙','Document':'▤'}[c])} &nbsp;${c}</button>`).join('');}
+function renderGrid(list=tools){$('grid').innerHTML=list.map(t=>`<article class="tool-card" onclick="openTool('${t[4]}')"><div class="ico">${t[2]}</div><h3>${t[0]}</h3><p>${t[3]}</p></article>`).join('')||'<p>No tools found. Try another search.</p>'}
+function setCat(c){active=c;$('workspace').classList.add('hidden');$('listing').classList.remove('hidden');renderCats();$('listTitle').textContent=c==='All tools'?'Popular tools':c+' tools';renderGrid(c==='All tools'?tools:tools.filter(t=>t[1]===c));}
+function searchTools(){const q=$('search').value.toLowerCase();active='All tools';renderCats();$('listTitle').textContent=q?'Search results':'Popular tools';renderGrid(tools.filter(t=>(t[0]+' '+t[1]+' '+t[3]).toLowerCase().includes(q)));}
+$('search').addEventListener('keydown',e=>{if(e.key==='Enter')searchTools()});renderCats();renderGrid();
+const meta=id=>tools.find(t=>t[4]===id);
+function field(label,id,type='text',placeholder='',value=''){return `<div class="field"><label for="${id}">${label}</label><input id="${id}" type="${type}" placeholder="${placeholder}" value="${value}"></div>`}
+function area(label,id,placeholder='Enter text here…',value=''){return `<div class="field"><label for="${id}">${label}</label><textarea id="${id}" placeholder="${placeholder}">${value}</textarea></div>`}
+function select(label,id,opts){return `<div class="field"><label for="${id}">${label}</label><select id="${id}">${opts.map(o=>`<option value="${o[0]}">${o[1]}</option>`).join('')}</select></div>`}
+function btn(label,fn='runTool()'){return `<button class="primary" onclick="${fn}">${label}</button>`}
+function out(){return '<div class="field"><label>Result</label><div class="output" id="result" aria-live="polite">Your result will appear here.</div></div>'}
+function openTool(id){const t=meta(id);$('listing').classList.add('hidden');$('workspace').classList.remove('hidden');let body='';
+const textArea=area('Your text','txt');
+switch(id){
+case'word':body=textArea+out()+btn('Count text');break;
+case'case':body=textArea+select('Conversion','mode',[['upper','UPPERCASE'],['lower','lowercase'],['title','Title Case'],['sentence','Sentence case']])+out()+btn('Convert');break;
+case'spaces':case'reverse':case'url':case'base64':case'html':case'slug':case'frequency':body=textArea+(id==='reverse'?select('Action','mode',[['all','Reverse all characters'],['words','Reverse word order']]):id==='url'||id==='base64'||id==='html'?select('Action','mode',[['encode','Encode'],['decode','Decode']]):'')+out()+btn('Process');break;
+case'json':body=area('JSON input','txt','Paste JSON here…')+select('Action','mode',[['pretty','Format / validate'],['minify','Minify']])+out()+btn('Process JSON');break;
+case'password':body=field('Password length','len','number','16','16')+`<div class="field"><label><input type="checkbox" id="symbols" checked> Include symbols</label></div>`+out()+btn('Generate password');break;
+case'uuid':body=out()+btn('Generate UUID');break;
+case'qr':body=field('Text or URL','txt','https://example.com')+`<div class="actions">${btn('Generate QR')}</div><div id="qrout" class="output" style="min-height:220px;display:grid;place-items:center"></div>`;break;
+case'compress':case'resize':case'convert':body=`<div class="field"><label>Select image</label><input type="file" id="file" accept="image/*"></div>`+(id==='resize'?field('Width (px)','w','number','800','800')+field('Height (px)','h','number','600','600'):'')+(id==='compress'?field('Quality (0.1–1)','quality','number','0.75','0.75'):'')+(id==='convert'?select('Output format','fmt',[['image/png','PNG'],['image/jpeg','JPEG'],['image/webp','WebP']]):'')+`<div class="actions">${btn(id==='compress'?'Compress image':id==='resize'?'Resize image':'Convert image')}</div><div id="imgout"></div>`;break;
+case'percent':body=field('What is the percentage?','a','number','20')+field('Of what number?','b','number','150')+out()+btn('Calculate');break;
+case'gst':body=field('Base amount (₹)','a','number','1000')+field('GST rate (%)','b','number','18')+select('Price type','mode',[['exclusive','Add GST to base amount'],['inclusive','GST included in amount']])+out()+btn('Calculate GST');break;
+case'age':body=field('Date of birth','dob','date')+out()+btn('Calculate age');break;
+case'bmi':body=field('Height (cm)','a','number','170')+field('Weight (kg)','b','number','65')+out()+btn('Calculate BMI')+'<p class="hint">BMI is a screening estimate, not a medical diagnosis.</p>';break;
+case'emi':body=field('Loan amount (₹)','a','number','500000')+field('Annual interest rate (%)','b','number','9')+field('Tenure (years)','c','number','5')+out()+btn('Calculate EMI');break;
+case'units':body=field('Value','a','number','1')+select('Conversion','mode',[['km-mi','Kilometres → Miles'],['mi-km','Miles → Kilometres'],['kg-lb','Kilograms → Pounds'],['lb-kg','Pounds → Kilograms'],['cm-in','Centimetres → Inches'],['in-cm','Inches → Centimetres'],['c-f','Celsius → Fahrenheit'],['f-c','Fahrenheit → Celsius']])+out()+btn('Convert');break;
+case'color':body=field('HEX color','txt','text','#5b6cff','#5b6cff')+out()+btn('Convert color');break;
+case'timestamp':body=field('Unix timestamp (seconds)','txt','number',String(Math.floor(Date.now()/1000)))+out()+btn('Convert timestamp');break;
+case'print':body='<p>Open the browser print dialog and choose <b>Save as PDF</b>. This works for the current page or any page you open.</p>'+btn('Open print dialog','window.print()');break;
+}
+$('workspace').innerHTML=`<div class="panel-top"><button class="back" onclick="backToTools()">← Back</button><div><h2>${t[2]} ${t[0]}</h2><p class="desc">${t[3]}</p></div></div>${body}`;
+window.currentTool=id;
+}
+function backToTools(){$('workspace').classList.add('hidden');$('listing').classList.remove('hidden')}
+function val(id){return $(id).value}
+function show(s){$('result').textContent=s}
+function runTool(){const id=window.currentTool;try{let x=val('txt')||'';switch(id){
+case'word':show(`Words: ${(x.trim().match(/\S+/g)||[]).length}\nCharacters (with spaces): ${x.length}\nCharacters (without spaces): ${x.replace(/\s/g,'').length}\nSentences: ${(x.match(/[.!?]+/g)||[]).length}\nParagraphs: ${x.trim()?x.trim().split(/\n\s*\n/).length:0}`);break;
+case'case':show(({upper:()=>x.toUpperCase(),lower:()=>x.toLowerCase(),title:()=>x.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()),sentence:()=>x.toLowerCase().replace(/(^\s*\w|[.!?]\s+\w)/g,c=>c.toUpperCase())})[val('mode')]());break;
+case'spaces':show(x.replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim());break;
+case'reverse':show(val('mode')==='words'?x.trim().split(/\s+/).reverse().join(' '):[...x].reverse().join(''));break;
+case'url':show(val('mode')==='encode'?encodeURIComponent(x):decodeURIComponent(x));break;
+case'base64':show(val('mode')==='encode'?btoa(unescape(encodeURIComponent(x))):decodeURIComponent(escape(atob(x.trim()))));break;
+case'html':if(val('mode')==='encode'){let d=document.createElement('div');d.textContent=x;show(d.innerHTML)}else{let d=document.createElement('textarea');d.innerHTML=x;show(d.value)}break;
+case'slug':show(x.toLowerCase().trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''));break;
+case'frequency':let m={};[...x].forEach(c=>m[c]=(m[c]||0)+1);show(Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`${c===' '?'[space]':c==='\\n'?'[newline]':c}: ${n}`).join('\n')||'No characters');break;
+case'json':let j=JSON.parse(x);show(val('mode')==='minify'?JSON.stringify(j):JSON.stringify(j,null,2));break;
+case'password':let n=Math.max(4,Math.min(128,Number(val('len'))||16)),chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789'+($('symbols').checked?'!@#$%^&*()-_=+[]{}?':'');let a=new Uint32Array(n);crypto.getRandomValues(a);show([...a].map(v=>chars[v%chars.length]).join(''));break;
+case'uuid':show(crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{let r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)}));break;
+case'qr':$('qrout').innerHTML='';if(!x.trim())throw Error('Enter text or a URL first.');if(!window.QRCode)throw Error('QR library could not load. Check your internet connection.');new QRCode($('qrout'),{text:x,width:190,height:190});break;
+case'percent':show(`${val('a')}% of ${val('b')} = ${(Number(val('a'))*Number(val('b'))/100).toLocaleString()}`);break;
+case'gst':let amount=Number(val('a')),rate=Number(val('b')),gst,total;if(val('mode')==='inclusive'){total=amount;gst=amount*rate/(100+rate)}else{gst=amount*rate/100;total=amount+gst}show(`Base amount: ₹${(total-gst).toFixed(2)}\nGST (${rate}%): ₹${gst.toFixed(2)}\nTotal: ₹${total.toFixed(2)}`);break;
+case'age':let dob=new Date(val('dob'));if(!val('dob')||isNaN(dob))throw Error('Choose a valid date.');let now=new Date();if(dob>now)throw Error('Date of birth cannot be in the future.');let y=now.getFullYear()-dob.getFullYear(),mo=now.getMonth()-dob.getMonth(),d=now.getDate()-dob.getDate();if(d<0){mo--;d+=new Date(now.getFullYear(),now.getMonth(),0).getDate()}if(mo<0){y--;mo+=12}show(`${y} years, ${mo} months, ${d} days`);break;
+case'bmi':let h=Number(val('a'))/100,w=Number(val('b'));if(h<=0||w<=0)throw Error('Enter valid height and weight.');let bmi=w/(h*h);show(`BMI: ${bmi.toFixed(1)}\nGeneral adult range: ${bmi<18.5?'Below 18.5 — underweight':bmi<25?'18.5–24.9 — normal range':bmi<30?'25–29.9 — overweight':'30 or above — obesity range'}`);break;
+case'emi':let p=Number(val('a')),r=Number(val('b'))/1200,months=Number(val('c'))*12;if(p<=0||months<=0||r<0)throw Error('Enter valid loan details.');let emi=r===0?p/months:p*r*Math.pow(1+r,months)/(Math.pow(1+r,months)-1);show(`Monthly EMI: ₹${emi.toFixed(2)}\nTotal payment: ₹${(emi*months).toFixed(2)}\nTotal interest: ₹${(emi*months-p).toFixed(2)}`);break;
+case'units':let v=Number(val('a')),f={'km-mi':v*.621371,'mi-km':v/0.621371,'kg-lb':v*2.20462,'lb-kg':v/2.20462,'cm-in':v/2.54,'in-cm':v*2.54,'c-f':v*9/5+32,'f-c':(v-32)*5/9};show(`${f[val('mode')].toFixed(4)}`);break;
+case'color':let hex=x.trim().replace('#','');if(!/^[0-9a-f]{6}$/i.test(hex))throw Error('Enter a valid 6-digit HEX color, e.g. #5b6cff');let rr=parseInt(hex.slice(0,2),16),gg=parseInt(hex.slice(2,4),16),bb=parseInt(hex.slice(4,6),16);show(`HEX: #${hex.toUpperCase()}\nRGB: rgb(${rr}, ${gg}, ${bb})`);$('result').style.borderLeft=`12px solid #${hex}`;break;
+case'timestamp':let dt=new Date(Number(x)*1000);if(isNaN(dt))throw Error('Enter a valid timestamp.');show(dt.toISOString()+'\nLocal: '+dt.toLocaleString());break;
+}}catch(e){if($('result'))show('Error: '+e.message);else alert(e.message)}}
+async function imageTool(){let file=$('file').files[0];if(!file){alert('Please select an image first.');return}let img=new Image(),url=URL.createObjectURL(file);img.onload=()=>{let w=img.width,h=img.height;if(window.currentTool==='resize'){w=Math.max(1,Number(val('w'))||w);h=Math.max(1,Number(val('h'))||h)}let c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);let type=window.currentTool==='convert'?val('fmt'):'image/jpeg',quality=window.currentTool==='compress'?Math.max(.1,Math.min(1,Number(val('quality'))||.75)):.9;c.toBlob(blob=>{let u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=(file.name.replace(/\.[^.]+$/,'')||'image')+(type==='image/png'?'.png':type==='image/webp'?'.webp':'.jpg');a.textContent='Download processed image';a.className='primary';a.style.display='inline-block';a.style.textDecoration='none';a.style.marginTop='12px';$('imgout').innerHTML=`<p>Original: ${img.width} × ${img.height} · ${(file.size/1024).toFixed(1)} KB<br>Output: ${w} × ${h} · ${(blob.size/1024).toFixed(1)} KB</p>`;$('imgout').appendChild(a);let preview=document.createElement('img');preview.src=u;preview.style.cssText='display:block;max-width:100%;max-height:220px;margin-top:12px;border-radius:10px';$('imgout').appendChild(preview)},type,quality);URL.revokeObjectURL(url)};img.onerror=()=>alert('Could not read this image.');img.src=url}
+document.addEventListener('click',e=>{if(e.target.matches('button.primary')&&['compress','resize','convert'].includes(window.currentTool))imageTool()});
+</script>
+</body></html>
